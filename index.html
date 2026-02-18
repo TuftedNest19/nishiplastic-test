@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="styles.css">
+    <link rel='icon' href='favicon.ico' type='image/png'/>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishi Plastic Industries | Premium Plastic Strapping Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-box-open"></i>
+                <span>Nishi Plastic</span>
+            </a>
+            
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#industries">Industries</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-contact">
+                <a href="tel:+932-019-1818">
+                    <i class="fas fa-phone"></i> 830-695-3431
+                </a>
+                <a href="#contact" class="btn btn-primary">Get a Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Premium Plastic Strapping Solutions</h1>
+            <p>Durable, reliable, and cost-effective strapping for all your packaging needs</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary">View Products</a>
+                <a href="#contact" class="btn btn-secondary">Request Sample</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Strapping</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>High Tensile Strength</h3>
+                    <p>Our straps withstand the toughest conditions without breaking or stretching.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Weather Resistant</h3>
+                    <p>Performs reliably in extreme temperatures and weather conditions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Cost-Effective</h3>
+                    <p>Reduce your packaging costs without compromising on quality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Custom Solutions</h3>
+                    <p>Tailored formulations to meet your specific packaging requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="pet">PET Straps</button>
+                <button class="filter-btn" data-filter="pp">PP Straps</button>
+                <button class="filter-btn" data-filter="specialty">Specialty Solutions</button>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="pet">
+                    <div class="product-img">
+                        <img src="https://cpimg.tistatic.com/01881803/b/10/Polyester-PET-Strap.jpg" alt="PET Strapping">
+                    </div>
+                    <div class="product-info">
+                        <h3>PET Strapping</h3>
+                        <p>High-performance polyester strapping with excellent recovery memory and tension retention for tensile strength ranging from 250-700kgs.</p>
+                        
+                    </div>
+                </div>
+                
+                <div class="product-card product-bopp" data-category="pp">
+                    <div class="product-img">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgVGjmY2_trthhPijm1U0ePBSodLjH1DvIkw&s" alt="PP Strapping">
+                    </div>
+                    <div class="product-info">
+                        <h3>PP Strapping</h3>
+                        <p>Versatile polypropylene strapping for light to medium duty applications.</p>
+                        
+                    </div>
+                </div>
+                
+                <!-- New product: BOPP strap -->
+                <div class="product-card product-virgin" data-category="pp">
+                    <div class="product-img">
+                        <!-- Photo: BOPP film/strapping (Wikimedia Commons) -->
+                        <img src="images/BOPP.png" alt="BOPP Strap">
+                    </div>
+                    <div class="product-info">
+                        <h3>BOPP Strap</h3>
+                        <p>Biaxially oriented polypropylene strap offering superior strength and consistent performance for medium to heavy-duty bundling.</p>
+                        
+                    </div>
+                </div>
+
+                <!-- New product: Virgin strap -->
+                <div class="product-card" data-category="pp">
+                    <div class="product-img">
+                        <!-- Photo: polypropylene/strap (Unsplash - Meg) -->
+                        <img src="images/virgin.jpeg" alt="Virgin Strap">
+                    </div>
+                    <div class="product-info">
+                        <h3>Virgin Strap</h3>
+                        <p>High-quality virgin polypropylene strap designed for consistent strength, minimal imperfections and reliable long-term performance.</p>
+                        
+                    </div>
+                </div>
+
+                <!-- New product: Rafia -->
+                <div class="product-card" data-category="pp">
+                    <div class="product-img">
+                        <!-- placeholder/local image (replace with asset if available) -->
+                        <img src="images/rafia.jpeg" alt="Rafia">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rafia</h3>
+                        <p>Durable raffia strap ideal for bundling, wrapping and light packaging applications where flexibility matters.</p>
+                    </div>
+                </div>
+
+                <!-- New product: Economy -->
+                <div class="product-card" data-category="pp">
+                    <div class="product-img">
+                        <!-- placeholder/local image (replace with asset if available) -->
+                        <img src="images/Economy.jpeg" alt="Economy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Economy</h3>
+                        <p>Cost-effective economy strapping for general purpose packaging — a practical choice for budget-conscious applications.</p>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries" id="industries">
+        <div class="container">
+            <h2 class="section-title">Industries We Serve</h2>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Logistics & Shipping</h3>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Construction</h3>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Food & Beverage</h3>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Manufacturing</h3>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-tractor"></i>
+                    </div>
+                    <h3>Agriculture</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        "Nishi Plastic's PET strapping reduced our breakage incidents by 32% compared to our previous supplier. Their product quality and customer service are exceptional."
+                    </div>
+                    <div class="testimonial-author">Harsh Patel</div>
+                    <div class="testimonial-position">Logistics Manager</div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        "We've been using Nishi Plastic's composite straps for our construction materials for 5 years now. Consistent quality and reliability that we can count on."
+                    </div>
+                    <div class="testimonial-author">Arjun Kumar</div>
+                    <div class="testimonial-position">Operations Director</div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        "The custom formulation they developed for our food packaging needs solved our moisture resistance problems. Great technical support throughout the process."
+                    </div>
+                    <div class="testimonial-author">Nirav Shah</div>
+                    <div class="testimonial-position">Packaging Engineer</div>
+                </div>
+            </div>
+            
+            <div class="slider-nav">
+                <div class="slider-dot active" data-slide="0"></div>
+                <div class="slider-dot" data-slide="1"></div>
+                <div class="slider-dot" data-slide="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    
+                    <div class="contact-details">
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <p>Phone: 830-695-3431 | 932-019-1818</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p>nishiplastic@gmail.com<br>sashikant4@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p>Plot No 40, Standard House, Pipariya<br>Silvassa - 396230</p>
+                                <!-- Google Maps embed for the address -->
+                                <div style="padding-top: 40px;">
+                                    <iframe src="https://maps.app.goo.gl/L6sWpnmczdsnwn8C7" width="400" height="300" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    
+                    <form action="https://api.web3forms.com/submit" method="POST">
+
+                        <div class="form-group">
+                            <input type="hidden" name="access_key" value="87647304-304b-45cd-b019-d80226d97ced">
+
+                            <label for="name">Name</label>
+                            <input name="name" id="name" required>
+                        
+                            <label for="company">Company</label>
+                            <input name="Company" id="company" required>
+                    
+                            <label for="email">Email</label>
+                            <input name="email" id="email" required>
+                        
+                            <label for="phone">Phone</label>
+                            <input name="tel" id="phone">
+                        
+                            <label for="interest">Product Interest</label>
+                            <select name='interest'id="interest">
+                                <option value="">Select an option</option>
+                                <option value="pet">PET Strapping</option>
+                                <option value="pp">PP Strapping</option>
+                                <option value="bopp">BOPP Strap</option>
+                                <option value="virgin">Virgin Strap</option>
+                                <option value="specialty">Specialty Solutions</option>
+                                <option value="rafia">Rafia</option>
+                                <option value="economy">Economy</option>
+                                <option value="other">Other</option>
+                            </select>
+                        
+                            <label for="message">Message</label>
+                            <textarea name='message'id="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Nishi Plastic Industries</h3>
+                    <p>Leading manufacturer of high-quality plastic packaging straps since 1992. Committed to innovation and customer satisfaction.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#">PET Strapping</a></li>
+                        <li><a href="#">PP Strapping</a></li>
+                        <li><a href="#">Economy strapping</a></li>
+                        <li><a href="#">rafia strapping</a></li>
+                        <li><a href="#">BOPP sstrapping</a></li>
+                        <li><a href="#">Virgin strapping</a></li>
+                        <li><a href="#">Specialty Solutions</a></li>
+                        <li><a href="#">Accessories</a></li>
+
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nishi Plastic Industries. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const nav = document.querySelector('nav');
+        
+        hamburger.addEventListener('click', () => {
+            nav.classList.toggle('active');
+            hamburger.innerHTML = nav.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Product Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active button
+                filterBtns.forEach(btn => btn.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.dataset.filter;
+                
+                // Filter products
+                productCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Testimonial Slider
+        const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+        const sliderDots = document.querySelectorAll('.slider-dot');
+        let currentSlide = 0;
+        
+        function showSlide(index) {
+            testimonialSlides.forEach(slide => slide.classList.remove('active'));
+            sliderDots.forEach(dot => dot.classList.remove('active'));
+            
+            testimonialSlides[index].classList.add('active');
+            sliderDots[index].classList.add('active');
+            currentSlide = index;
+        }
+        
+        sliderDots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                const slideIndex = parseInt(dot.dataset.slide);
+                showSlide(slideIndex);
+            });
+        });
+        
+        // Auto slide change
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % testimonialSlides.length;
+            showSlide(currentSlide);
+        }, 5000);
+    </script>
+</body>
+
+</html>
+
+
+
+
